@@ -1,0 +1,492 @@
+<configs>
+
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_announce_closed']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_announce_closing']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_announce_open']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_announce_special']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_refuse']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_buy_rare_item']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_sale_accepted']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_sale_declined']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_trade']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_quest_complete']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_quest_accepted']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_quest_declined']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_quest_incomplete']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_quest_offer']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_favor_quest']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_favor_quest_complete']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_favor_quest_reply']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_firstgreet']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_greetaft']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_greetbloodmoon']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_greeteve']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_greeting']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_greetmorn']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_greetnightfall']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_greetsick']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_idle']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_helpful_tip']" />
+<remove xpath="/Sounds/SoundDataNode[@name='trader_rekt_rumor']" />	
+
+<append xpath="/Sounds">
+
+	<SoundDataNode name="trader_rekt_announce_closed"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Announce.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (1)" Subtitle="trader_rekt_announce_closed_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_announce_closed_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_announce_closed_03"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_announce_closing"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Announce.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (5)" Subtitle="trader_rekt_announce_closing_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (13)" Subtitle="trader_rekt_announce_closing_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (2)" Subtitle="trader_rekt_announce_closing_03"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_announce_open"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Announce.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (1)" Subtitle="trader_rekt_announce_open_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_announce_open_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_announce_open_03"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_announce_special"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Announce.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_announce_special_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_announce_special_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_announce_special_03"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_refuse"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_refuse_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (11)" Subtitle="trader_rekt_refuse_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_refuse_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_refuse_04"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_buy_rare_item"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_buy_rare_item_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_buy_rare_item_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_buy_rare_item_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_buy_rare_item_04"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_sale_accepted"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_sale_accepted_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (4)" Subtitle="trader_rekt_sale_accepted_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_sale_accepted_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_sale_accepted_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (5)" Subtitle="trader_rekt_sale_accepted_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_sale_accepted_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_sale_declined"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_sale_declined_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_sale_declined_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_sale_declined_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_sale_declined_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_sale_declined_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_sale_declined_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_trade"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_trade_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (5)" Subtitle="trader_rekt_trade_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_trade_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (4)" Subtitle="trader_rekt_trade_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (13)" Subtitle="trader_rekt_trade_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_trade_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_quest_complete"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_quest_complete_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_quest_complete_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (4)" Subtitle="trader_rekt_quest_complete_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_quest_complete_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (2)" Subtitle="trader_rekt_quest_complete_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (11)" Subtitle="trader_rekt_quest_complete_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_quest_accepted"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_quest_accepted_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_quest_accepted_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (1)" Subtitle="trader_rekt_quest_accepted_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (5)" Subtitle="trader_rekt_quest_accepted_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_quest_accepted_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_quest_accepted_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_quest_declined"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (2)" Subtitle="trader_rekt_quest_declined_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_quest_declined_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_quest_declined_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_quest_declined_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (5)" Subtitle="trader_rekt_quest_declined_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (4)" Subtitle="trader_rekt_quest_declined_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_quest_incomplete"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_quest_incomplete_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_quest_incomplete_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_quest_incomplete_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_quest_incomplete_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_quest_incomplete_05"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_quest_offer"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (13)" Subtitle="trader_rekt_quest_offer_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (4)" Subtitle="trader_rekt_quest_offer_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_quest_offer_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (1)" Subtitle="trader_rekt_quest_offer_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_quest_offer_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_quest_offer_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_favor_quest"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_favor_quest"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_favor_quest_complete"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_favor_quest_complete"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_favor_quest_reply"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_favor_quest_reply_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (1)" Subtitle="trader_rekt_favor_quest_reply_02"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_firstgreet"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (13)" Subtitle="trader_rekt_firstgreet_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (2)" Subtitle="trader_rekt_firstgreet_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_firstgreet_03"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_greetaft"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (5)" Subtitle="trader_rekt_greetaft_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_greetaft_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_greetaft_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (2)" Subtitle="trader_rekt_greetaft_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (13)" Subtitle="trader_rekt_greetaft_05"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_greetbloodmoon"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_greetbloodmoon_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_greetbloodmoon_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_greetbloodmoon_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_greetbloodmoon_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_greetbloodmoon_05"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_greeteve"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_greeteve_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (11)" Subtitle="trader_rekt_greeteve_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (1)" Subtitle="trader_rekt_greeteve_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_greeteve_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_greeteve_05"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_greeting"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_greeting_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_greeting_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_greeting_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_greeting_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_greeting_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_greeting_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_greetmorn"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_greetmorn_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_greetmorn_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_greetmorn_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_greetmorn_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_greetmorn_05"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_greetnightfall"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (8)" Subtitle="trader_rekt_greetnightfall_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_greetnightfall_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_greetnightfall_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_greetnightfall_04"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_greetsick"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_greetsick_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_greetsick_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_greetsick_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_greetsick_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_greetsick_05"/>
+
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_idle"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (2)" Subtitle="trader_rekt_idle_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_idle_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (14)" Subtitle="trader_rekt_idle_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (0)" Subtitle="trader_rekt_idle_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (10)" Subtitle="trader_rekt_idle_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_idle_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_helpful_tip"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_helpful_tip_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (1)" Subtitle="trader_rekt_helpful_tip_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (5)" Subtitle="trader_rekt_helpful_tip_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (11)" Subtitle="trader_rekt_helpful_tip_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (7)" Subtitle="trader_rekt_helpful_tip_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_helpful_tip_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	<SoundDataNode name="trader_rekt_rumor"> <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_TraderRekt.prefab"/>
+		<Noise ID="4" noise="60" time="2" heat_map_strength="0.2" heat_map_time="90"/>
+
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (13)" Subtitle="trader_rekt_rumor_01"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (3)" Subtitle="trader_rekt_rumor_02"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (9)" Subtitle="trader_rekt_rumor_03"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (12)" Subtitle="trader_rekt_rumor_04"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (2)" Subtitle="trader_rekt_rumor_05"/>
+		<AudioClip ClipName="#@modfolder:Resources/RektPeanutsSounds.unity3d?RektPeanuts/wahwah (6)" Subtitle="trader_rekt_rumor_06"/>
+		<LocalCrouchVolumeScale value="1.0"/>
+		<CrouchNoiseScale value="0.5"/>
+		<NoiseScale value="1"/>
+		<MaxVoices value="10"/>
+		<MaxRepeatRate value="1.111"/>
+	</SoundDataNode>
+
+	  
+  </append>
+	
+	<!---
+		trader_rekt_announce_closed
+		trader_rekt_announce_closing
+		trader_rekt_announce_open
+		trader_rekt_announce_special
+		trader_rekt_refuse
+		trader_rekt_buy_rare_item
+		trader_rekt_sale_accepted
+		trader_rekt_sale_declined
+		trader_rekt_trade
+		trader_rekt_quest_complete
+		trader_rekt_quest_accepted
+		trader_rekt_quest_declined
+		trader_rekt_quest_incomplete
+		trader_rekt_quest_offer
+		trader_rekt_favor_quest
+		trader_rekt_favor_quest_complete
+		trader_rekt_favor_quest_reply
+		trader_rekt_firstgreet
+		trader_rekt_greetaft
+		trader_rekt_greetbloodmoon
+		trader_rekt_greeteve
+		trader_rekt_greeting
+		trader_rekt_greetmorn
+		trader_rekt_greetnightfall
+		trader_rekt_greetsick
+		trader_rekt_idle
+		trader_rekt_helpful_tip
+		trader_rekt_rumor
+		
+	-->
+</configs>	
